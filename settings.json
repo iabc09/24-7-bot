@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
+        "Hello",
         "Subscribe to Rydeneditz!",
-        "hello"
+        ""
       ]
     },
     "chat-log": true,
